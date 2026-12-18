@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hey, I'am Oscar
 
-<!--
-**RACSORNAIHK/RACSORNAIHK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Developer | Engineering & Technology
 
-Here are some ideas to get you started:
+Interested in software development, programming and engineering solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages & Technologies**
+- CSS
+- JavaScript (JS)
+- TypeScript (TS)
+- Python (PY)
+- Ruby
+
+Always learning, experimenting with new technologies and building projects through code. 🚀
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=RACSORNAIHK&theme=dark&short_numbers=true)](https://git.io/streak-stats)
+
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=anuraghazra)](https://github.com/stats-organization/github-stats-extended)
